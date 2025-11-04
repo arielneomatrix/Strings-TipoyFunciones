@@ -70,6 +70,20 @@ namespace Strings_TipoyFunciones
                     Console.WriteLine(string.IsNullOrEmpty(cadenaVacia)); // True
                     Console.WriteLine(string.IsNullOrWhiteSpace(cadenaConEspacios)); // True
 
+                    //Longitud de la cadena
+                    string ejemplo = "Ejemplo";
+                    Console.WriteLine($"La longitud de la cadena es: {ejemplo.Length}"); // 7
+
+                    //Unir varias cadenas de texto
+                    string[] palabrasParaUnir = { "C#", "es", "genial" };
+                    string fraseUnida = string.Join(" ", palabrasParaUnir);
+                    Console.WriteLine(fraseUnida); // C# es genial
+
+                    string[] multilinea = { "Esta", "es una", "cadena" , "de texto", "que abarca", "varias líneas." };
+                    string textoMultilinea = string.Join(" ", multilinea);
+                    Console.WriteLine(textoMultilinea);
+
+
 
 
 
